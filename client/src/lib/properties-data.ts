@@ -139,5 +139,44 @@ export const properties: Property[] = [
       phone: "+34 600 678 901",
       email: "david@inmovr.com"
     }
+  },
+  {
+    id: "7",
+    title: "Chalet Unifamiliar Premium",
+    location: "Majadahonda, Madrid",
+    price: 8980000,
+    type: "house",
+    bedrooms: 6,
+    bathrooms: 5,
+    area: 300,
+    features: ["Parcela 800m²", "Piscina climatizada", "Spa", "Gimnasio", "Wine cellar"],
+    description: "Lujoso chalet unifamiliar con todas las comodidades y acabados premium.",
+    vrVideo: "/models/house3.glb",
+    vrVideoType: "model",
+    thumbnailImage: "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=400&h=250&fit=crop",
+    agent: {
+      name: "David Fernández",
+      phone: "+34 600 678 901",
+      email: "david@inmovr.com"
+    }
+  {
+    id: "8",
+    title: "Chalet Unifamiliar Premium",
+    location: "Majadahonda, Madrid",
+    price: 8980000,
+    type: "house",
+    bedrooms: 6,
+    bathrooms: 5,
+    area: 300,
+    features: ["Parcela 800m²", "Piscina climatizada", "Spa", "Gimnasio", "Wine cellar"],
+    description: "Lujoso chalet unifamiliar con todas las comodidades y acabados premium.",
+    vrVideo: "/models/house3.glb",
+    vrVideoType: "model",
+    thumbnailImage: "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=400&h=250&fit=crop",
+    agent: {
+      name: "David Fernández",
+      phone: "+34 600 678 901",
+      email: "david@inmovr.com"
+    }
   }
 ];
